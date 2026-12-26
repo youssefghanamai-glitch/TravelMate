@@ -1,0 +1,7 @@
+# TravelMate - runs on free Google Colab (CPU is enough)
+numpy>=1.24
+fastembed>=0.3            # ONNX sentence embeddings, no torch needed
+# optional: only for the LLM extraction backend (local open model)
+# transformers>=4.44
+# torch>=2.2
+# openai>=1.0             # only if you plug an OpenAI-compatible endpoint

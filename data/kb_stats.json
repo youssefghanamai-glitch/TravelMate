@@ -1,0 +1,13 @@
+{
+ "n_places": 139,
+ "with_pageviews": 48,
+ "with_price": 1,
+ "with_fee_flag": 8,
+ "tier_counts": {
+  "1": 26,
+  "2": 57,
+  "3": 56
+ },
+ "cities": 56,
+ "categories": 11
+}

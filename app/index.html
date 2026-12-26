@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TravelMate — اقتراح أماكن سياحية في مصر</title>
+<style>
+  @font-face{font-family:"Anton";src:url("fonts/Anton-Regular.ttf") format("truetype");font-display:swap}
+  @font-face{font-family:"Archivo";src:url("fonts/Archivo.ttf") format("truetype");font-display:swap}
+  @font-face{font-family:"PlexMono";src:url("fonts/IBMPlexMono-Regular.ttf") format("truetype");font-display:swap}
+  @font-face{font-family:"Caveat";src:url("fonts/Caveat.ttf") format("truetype");font-display:swap}
+  :root{
+    --cream:#f3ead8; --paper:#fbf6ea; --ink:#221d16; --orange:#d95d14;
+    --red:#a61e14; --mustard:#e0a100; --muted:#6d6250; --line:#d8c9a8;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--ink); font-size:17px; line-height:1.75;
+    font-family:"Archivo","Noto Sans Arabic","Segoe UI",system-ui,sans-serif;
+    background:
+      radial-gradient(circle at 1px 1px, rgba(34,29,22,.10) 1px, transparent 1.6px) 0 0/22px 22px,
+      linear-gradient(180deg,#f6efdd,#efe3c9 60%,#f3ead8);
+  }
+  .wrap{max-width:1060px;margin:0 auto;padding:0 18px 70px;position:relative}
+
+  /* ---------- masthead ---------- */
+  header{position:relative;padding:34px 0 0;overflow:visible}
+  .top-meta{
+    position:relative;z-index:5;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    font-family:"PlexMono",monospace;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--ink);direction:ltr;
+  }
+  .top-meta b{color:var(--red)}
+  h1{
+    direction:ltr;text-align:left;margin:2px 0 0;position:relative;z-index:2;
+    font-family:"Anton","Arial Narrow",sans-serif;font-weight:400;
+    font-size:clamp(42px,11.4vw,146px);white-space:nowrap;line-height:.92;letter-spacing:.005em;
+    color:var(--orange);text-transform:uppercase;
+    text-shadow:.045em .045em 0 var(--red);
+  }
+  h1 .mate{color:var(--red);text-shadow:.045em .045em 0 var(--mustard)}
+  .cut{position:absolute;z-index:3;box-shadow:6px 8px 0 rgba(34,29,22,.18);
+    clip-path:polygon(2% 4%,97% 0,100% 94%,94% 100%,3% 97%,0 88%)}
+  .cut img{display:block;width:100%;height:100%;object-fit:cover;filter:sepia(.25) contrast(1.05)}
+  .cut-pyramids{width:min(270px,34vw);aspect-ratio:4/3;right:2px;top:calc(clamp(42px,11.4vw,146px) + 34px);transform:rotate(2.5deg)}
+  .cut-stamp{width:min(104px,18vw);aspect-ratio:1;right:min(268px,36vw);top:calc(clamp(42px,11.4vw,146px) + 150px);transform:rotate(-7deg);z-index:4}
+  .hand{
+    position:absolute;z-index:4;left:8px;top:calc(clamp(42px,11.4vw,146px) + 52px);
+    font-family:"Caveat",cursive;font-size:clamp(22px,3.4vw,34px);color:var(--red);
+    transform:rotate(-3deg);direction:ltr;
+  }
+  .reg{position:absolute;font-family:"PlexMono",monospace;color:var(--ink);opacity:.65;font-size:18px;z-index:1}
+  .red-band{
+    margin-top:clamp(120px,17vw,190px);background:var(--red);color:var(--paper);
+    padding:14px 20px 16px;position:relative;z-index:2;
+    clip-path:polygon(0 12%,4% 0,96% 4%,100% 0,99.4% 88%,95% 100%,3% 96%,0 100%);
+    display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  }
+  .red-band .tag{font-size:clamp(19px,3vw,27px);font-weight:800;line-height:1.5}
+  .red-band .cats{font-family:"PlexMono",monospace;font-size:12px;letter-spacing:.12em;direction:ltr;text-transform:uppercase}
+  .route{height:26px;position:relative;direction:ltr}
+  .route svg{width:100%;height:100%;overflow:visible}
+
+  /* ---------- search panel ---------- */
+  .search{
+    margin-top:8px;background:var(--paper);border:2.5px solid var(--ink);
+    box-shadow:10px 10px 0 var(--orange);padding:20px 20px 16px;position:relative;
+  }
+  .search::before{
+    content:"اكتب طلبك بالعامية";position:absolute;top:-17px;inset-inline-start:16px;
+    background:var(--mustard);color:var(--ink);font-weight:800;font-size:14px;
+    padding:2px 14px;transform:rotate(-1.4deg);border:2px solid var(--ink);
+  }
+  textarea{
+    width:100%;min-height:92px;resize:vertical;border:0;outline:0;background:transparent;
+    font:inherit;font-size:21px;font-weight:600;color:var(--ink);padding:8px 2px 4px;
+  }
+  textarea::placeholder{color:#b3a284;font-weight:500}
+  .row{display:flex;align-items:flex-end;gap:14px;justify-content:space-between;flex-wrap:wrap;
+    border-top:2px dashed var(--line);padding-top:14px}
+  .examples{display:flex;flex-wrap:wrap;gap:8px;max-width:720px}
+  .chip{
+    background:transparent;color:var(--ink);border:1.8px dashed var(--red);border-radius:2px;
+    padding:6px 12px;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;transform:rotate(-.4deg);
+  }
+  .chip:nth-child(2){transform:rotate(.6deg);border-color:var(--orange)}
+  .chip:nth-child(3){transform:rotate(-.8deg);border-color:var(--mustard)}
+  .chip:hover{background:var(--red);color:var(--paper)}
+  button.go{
+    background:var(--red);color:var(--paper);border:2.5px solid var(--ink);
+    box-shadow:5px 5px 0 var(--ink);padding:12px 38px;font:inherit;
+    font-size:21px;font-weight:900;cursor:pointer;transform:rotate(-1deg);
+  }
+  button.go:hover{background:var(--orange)}
+  button.go:active{transform:translate(3px,3px) rotate(-1deg);box-shadow:2px 2px 0 var(--ink)}
+  button.go:disabled{opacity:.55;cursor:default}
+
+  /* ---------- sections ---------- */
+  section{margin-top:42px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+  h2{margin:0;font-size:clamp(24px,4vw,34px);font-weight:900;line-height:1.35;
+    background:linear-gradient(transparent 62%,var(--mustard) 62%,var(--mustard) 92%,transparent 92%);
+    padding:0 4px}
+  .sec-en{font-family:"PlexMono",monospace;font-size:11.5px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--red);direction:ltr}
+  .panel{background:linear-gradient(rgba(251,246,234,.88),rgba(251,246,234,.88)),url("assets/map.jpg") left center/340px auto no-repeat var(--paper);border:2px solid var(--ink);box-shadow:7px 7px 0 rgba(166,30,20,.85);padding:16px 18px}
+  .field-chips{display:flex;flex-wrap:wrap;gap:9px}
+  .field-chip{
+    display:inline-flex;align-items:baseline;gap:7px;background:var(--orange);color:#fff8ec;
+    border:2px solid var(--ink);padding:5px 14px;font-size:16px;line-height:1.6;transform:rotate(-.6deg);
+  }
+  .field-chip:nth-child(even){background:var(--red);transform:rotate(.7deg)}
+  .field-chip .k{font-size:13px;opacity:.85}
+  .field-chip .v{font-weight:900}
+  .fields-note{color:var(--muted);font-size:14.5px;margin:10px 2px 0}
+  .fields-toggle{
+    background:none;border:0;padding:4px 2px;margin-top:6px;font:inherit;font-size:14.5px;
+    font-weight:700;color:var(--red);cursor:pointer;text-decoration:underline;text-underline-offset:4px;
+  }
+  .fields-all{margin-top:8px;border-top:2px dashed var(--line)}
+  .fields-all[hidden]{display:none}
+  .fields-all table{width:100%;border-collapse:collapse;font-size:15.5px}
+  .fields-all td{padding:7px 4px;border-bottom:1px solid var(--line)}
+  .fields-all tr:last-child td{border-bottom:0}
+  .fields-all td.k{color:var(--muted);width:45%}
+  .fields-all td.v{font-weight:800}
+  .fields-all tr.empty td.v{color:#b9ab8d;font-weight:500}
+
+  .step{display:flex;justify-content:space-between;gap:12px;padding:10px 2px;border-bottom:1.5px dashed var(--line)}
+  .step .n{font-family:"Anton",sans-serif;color:var(--red);font-size:19px;white-space:nowrap;direction:ltr}
+  .step.muted{color:#a29372}.step.muted .n{color:#a29372}
+  .left{margin-top:12px;background:var(--ink);color:var(--cream);font-weight:800;
+    padding:9px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .left .big{font-family:"Anton",sans-serif;font-size:24px;color:var(--mustard);direction:ltr}
+
+  /* ---------- results ---------- */
+  .places{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .place{
+    background:var(--paper);border:2.2px solid var(--ink);padding:18px 18px 14px;position:relative;
+    box-shadow:7px 7px 0 rgba(34,29,22,.85);
+  }
+  .place:nth-child(odd){transform:rotate(-.35deg)}
+  .place:nth-child(even){transform:rotate(.4deg);box-shadow:7px 7px 0 rgba(217,93,20,.9)}
+  .place .top{display:flex;gap:16px;align-items:flex-start}
+  .rank{font-family:"Anton",sans-serif;font-size:64px;line-height:.9;color:var(--orange);
+    text-shadow:3px 3px 0 var(--mustard);direction:ltr;min-width:52px;text-align:center}
+  .place:nth-child(even) .rank{color:var(--red)}
+  .name{font-size:23px;font-weight:900;margin:2px 0 6px;line-height:1.45}
+  .stamps{display:flex;gap:7px;flex-wrap:wrap}
+  .stamp{font-size:13px;font-weight:800;color:var(--red);border:1.8px dashed var(--red);
+    padding:1px 10px;transform:rotate(-1.2deg);background:rgba(224,161,0,.14)}
+  .stamp.city{color:var(--ink);border-color:var(--ink);transform:rotate(1deg)}
+  .bar{height:12px;background:repeating-linear-gradient(45deg,#e7dcc0 0 8px,#ded0ae 8px 16px);
+    border:1.8px solid var(--ink);margin:14px 0 6px;overflow:hidden}
+  .bar>i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--orange) 0 10px,var(--red) 10px 20px)}
+  .score{font-family:"PlexMono",monospace;font-size:12.5px;letter-spacing:.08em;color:var(--muted)}
+  .score b{font-family:"Anton",sans-serif;font-size:19px;color:var(--red);letter-spacing:0}
+  ul.reasons{margin:8px 0 2px;padding-inline-start:20px}
+  ul.reasons li{margin:3px 0;font-size:15.5px}
+  ul.reasons li::marker{color:var(--orange)}
+  .empty-state{font-size:17px;font-weight:700;background:var(--paper);border:2px dashed var(--red);padding:16px 18px}
+
+  /* ---------- footer collage ---------- */
+  footer{margin-top:64px;position:relative}
+  .foot-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .foot-strip figure{margin:0;border:2px solid var(--ink);overflow:hidden;aspect-ratio:4/3;background:var(--paper)}
+  .foot-strip figure:nth-child(odd){transform:rotate(-1.2deg)}
+  .foot-strip figure:nth-child(even){transform:rotate(1.1deg) translateY(8px)}
+  .foot-strip img{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.25) contrast(1.05)}
+  .foot-band{margin-top:22px;background:var(--ink);color:var(--cream);padding:12px 18px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+  .foot-band .mono{font-family:"PlexMono",monospace;font-size:11.5px;letter-spacing:.14em;direction:ltr;text-transform:uppercase}
+  .foot-band .hand2{font-family:"Caveat",cursive;font-size:26px;color:var(--mustard);direction:ltr;transform:rotate(-2deg)}
+
+  @media (max-width:760px){
+    h1{font-size:10.4vw}
+    .places{grid-template-columns:1fr}
+    .cut-pyramids{top:118px;width:46vw}
+    .cut-stamp{display:none}
+    .red-band{margin-top:150px}
+    .hand{display:none}
+    .foot-strip{grid-template-columns:repeat(2,1fr)}
+    button.go{width:100%}
+    .rank{font-size:50px;min-width:42px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="top-meta">
+      <span>DS411 · NLP PROJECT</span>
+      <span>EGYPT · <b>139 PLACES</b> · 56 CITIES</span>
+      <span>EST. 2026</span>
+    </div>
+    <span class="reg" style="top:38px;inset-inline-start:-6px">+</span>
+    <span class="reg" style="bottom:120px;inset-inline-end:-4px">+</span>
+    <h1>Travel<span class="mate">Mate</span></h1>
+    <div class="cut cut-pyramids"><img src="assets/pyramids.jpg" alt="الأهرامات وأبو الهول"></div>
+    <div class="cut cut-stamp"><img src="assets/stamp.jpg" alt="طابع أبو الهول"></div>
+    <div class="hand">say it in Arabic, we rank Egypt for you!</div>
+    <div class="red-band">
+      <div class="tag">قولّنا عايز تروح فين بكلامك العادي… وإحنا نرتّبلك مصر</div>
+      <div class="cats">Parks · Sea · Museums · Heritage</div>
+    </div>
+    <div class="route" aria-hidden="true">
+      <svg viewBox="0 0 1000 26" preserveAspectRatio="none">
+        <path d="M4,20 C220,2 420,24 620,10 S920,4 996,14" fill="none" stroke="#a61e14" stroke-width="2.4" stroke-dasharray="7 7"/>
+        <circle cx="4" cy="20" r="5" fill="#d95d14"/><circle cx="996" cy="14" r="5" fill="#a61e14"/>
+      </svg>
+    </div>
+  </header>
+
+  <div class="search">
+    <textarea id="q" placeholder="مثال: عايز مكان هادي في أسوان معايا عيال وميزانيتي 200 جنيه"></textarea>
+    <div class="row">
+      <div class="examples" id="examples">
+        <button class="chip">متحف مشهور في القاهرة ميزانيتي 300 جنيه</button>
+        <button class="chip">عايز حاجة تاريخية في الأقصر</button>
+        <button class="chip">مكان هادي في أسوان بعيد عن الزحمة</button>
+      </div>
+      <button class="go" id="go">اقترح ←</button>
+    </div>
+  </div>
+
+  <div id="out"></div>
+
+  <footer>
+    <div class="foot-strip">
+      <figure><img src="assets/felucca.jpg" alt="فلوكة في النيل"></figure>
+      <figure><img src="assets/temple.jpg" alt="أعمدة معبد"></figure>
+      <figure><img src="assets/street.jpg" alt="شارع قاهري قديم"></figure>
+      <figure><img src="assets/phone.jpg" alt="موبايل في الإيد"></figure>
+    </div>
+    <div class="foot-band">
+      <span class="mono">TravelMate · Arabic free-text → ranked places</span>
+      <span class="hand2">have a great trip!</span>
+      <span>حدائق • بحر • متاحف • آثار</span>
+    </div>
+  </footer>
+</div>
+
+<script>
+const out = document.getElementById('out');
+const qEl = document.getElementById('q');
+const go = document.getElementById('go');
+
+document.querySelectorAll('#examples .chip').forEach(b => b.onclick = () => { qEl.value = b.textContent; run(); });
+go.onclick = run;
+qEl.addEventListener('keydown', e => { if(e.key === 'Enter' && (e.ctrlKey || e.metaKey)) run(); });
+
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+async function run(){
+  const q = qEl.value.trim();
+  if(!q) return;
+  go.disabled = true; go.textContent = 'لحظة…';
+  out.innerHTML = '';
+  try{
+    const BASE = location.protocol === 'file:' ? 'http://127.0.0.1:8000' : '';
+    const r = await fetch(BASE + '/api/recommend?q=' + encodeURIComponent(q));
+    const d = await r.json();
+    if(d.error) throw new Error(d.error);
+    render(d);
+  }catch(e){
+    out.innerHTML = '<section><p class="empty-state">حصلت مشكلة، جرّب تاني. (اتأكد إن السيرفر شغال: python3 app/server.py)</p></section>';
+  }finally{ go.disabled = false; go.textContent = 'اقترح ←'; }
+}
+
+function head(ar, en){
+  return `<div class="sec-head"><h2>${ar}</h2><span class="sec-en">${en}</span></div>`;
+}
+
+function render(d){
+  const mentioned = d.fields.filter(f => f.mentioned);
+  const chips = mentioned.length ? mentioned.map(f => `
+      <span class="field-chip"><span class="k">${esc(f.label)}:</span><span class="v">${esc(f.value)}</span></span>`).join('')
+    : '<span class="fields-note" style="margin:0">مفيش شروط محددة في كلامك، فهنقترح على أساس تشابه النص بس.</span>';
+  const missing = d.fields.length - mentioned.length;
+  const note = mentioned.length && missing
+    ? `<p class="fields-note">باقي الحقول (${missing}) مذكرتهاش، فمش هنفلتر بيها.</p>` : '';
+  const allRows = d.fields.map(f => `
+      <tr class="${f.mentioned ? '' : 'empty'}"><td class="k">${esc(f.label)}</td>
+      <td class="v">${f.mentioned ? esc(f.value) : 'مذكرتوش'}</td></tr>`).join('');
+  const fields = `
+    <div class="panel">
+      <div class="field-chips">${chips}</div>
+      ${note}
+      <button type="button" class="fields-toggle" id="fieldsToggle" aria-expanded="false">عرض كل الحقول الثمانية</button>
+      <div class="fields-all" id="fieldsAll" hidden><table>${allRows}</table></div>
+    </div>`;
+
+  let steps = '';
+  if(d.steps.length){
+    steps = d.steps.map(s => s.removed > 0 ? `
+      <div class="step"><span>اتشال ${s.removed} مكان (${esc(s.label)})</span>
+      <span class="n">${s.left} LEFT</span></div>` : `
+      <div class="step muted"><span>مفيش مكان اتشال (${esc(s.label)})</span>
+      <span class="n">${s.left} LEFT</span></div>`).join('');
+    steps = `<section>${head('قبل الترتيب: شيلنا اللي مش مناسب','Hard filter')}
+      <div class="panel">${steps}
+      <div class="left"><span>بعد الفلترة</span><span class="big">${d.left} / ${d.total}</span><span>مكان</span></div></div></section>`;
+  } else {
+    steps = `<section>${head('قبل الترتيب: شيلنا اللي مش مناسب','Hard filter')}
+      <div class="panel"><div class="left"><span>مفيش شروط في طلبك، فبنرتّب الكل</span>
+      <span class="big">${d.total}</span><span>مكان</span></div></div></section>`;
+  }
+
+  let places = '';
+  if(d.results.length){
+    places = '<div class="places">' + d.results.map(p => {
+      const [kind, city] = String(p.kind).split(' · ');
+      return `
+      <article class="place">
+        <div class="top"><div class="rank">${String(p.rank).padStart(2,'0')}</div>
+          <div><p class="name">${esc(p.name)}</p>
+            <div class="stamps"><span class="stamp">${esc(kind || '')}</span>${city ? `<span class="stamp city">${esc(city)}</span>` : ''}</div>
+          </div>
+        </div>
+        <div class="bar"><i style="width:${Math.max(6, Math.min(100, p.score))}%"></i></div>
+        <div class="score">MATCH SCORE <b>${p.score}%</b> · درجة التوافق</div>
+        <ul class="reasons">${p.reasons.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      </article>`;}).join('') + '</div>';
+  } else {
+    places = `<p class="empty-state">مفيش مكان مناسب للشروط دي. جرّب توسّع الميزانية أو تغيّر المدينة.</p>`;
+  }
+
+  out.innerHTML = `
+    <section>${head('اللي فهمناه من كلامك','Understood fields')}${fields}</section>
+    ${steps}
+    <section>${head('أماكن نقترحها عليك','Ranked for you')}${places}</section>`;
+
+  const toggle = document.getElementById('fieldsToggle');
+  const all = document.getElementById('fieldsAll');
+  toggle.onclick = () => {
+    const open = all.hidden;
+    all.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? 'إخفاء كل الحقول' : 'عرض كل الحقول الثمانية';
+  };
+}
+
+const pre = new URLSearchParams(location.search).get('q');
+if(pre){ qEl.value = pre; run(); }
+</script>
+</body>
+</html>

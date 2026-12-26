@@ -1,0 +1,1446 @@
+[
+ {
+  "id": "q000",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف آثار في الأقصر",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q3775633",
+   "Q820028",
+   "Q1427051"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q001",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف متاحف في الجيزة",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q5348411",
+   "Q2583681",
+   "Q1784177"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q002",
+  "text": "أشهر موقع أثري في الأقصر عندكم؟",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q676508",
+   "Q1323768",
+   "Q286631",
+   "Q431422"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q003",
+  "text": "أشهر موقع أثري في سنورس عندكم؟",
+  "gold_demand": {
+   "D": "سنورس",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q657455",
+   "Q11944150",
+   "Q804269"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q004",
+  "text": "عايز أروح القاهرة وأشوف متاحف، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q201219",
+   "Q2586045",
+   "Q3330629",
+   "Q372088"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q005",
+  "text": "أشهر حاجة متحفية في الجيزة عندكم؟",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q5348411",
+   "Q2583681",
+   "Q1784177"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q006",
+  "text": "عايز أروح الجيزة وأشوف معالم، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q2474653",
+   "Q7401018",
+   "Q37200",
+   "Q3438824"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q007",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف حدائق في القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q286446",
+   "Q6392353",
+   "Q12207340"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q008",
+  "text": "إيه أحسن حاجة في دهب؟",
+  "gold_demand": {
+   "D": "دهب",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q885734"
+  ],
+  "origin": "hand",
+  "split": "test"
+ },
+ {
+  "id": "q009",
+  "text": "عايز أشوف حاجة تاريخية قديمة جدا في الأقصر، مش مهم السعر",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q522862",
+   "Q373909",
+   "Q750209"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q010",
+  "text": "نفسي في حاجة تتشاف مشهورة في الحوامدية",
+  "gold_demand": {
+   "D": "الحوامدية",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q220276",
+   "Q135318"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q011",
+  "text": "عايز أروح القاهرة وأشوف حاجة تتشاف، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q312342",
+   "Q1988240",
+   "Q307747",
+   "Q2041270"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q012",
+  "text": "مكان هادي في أسوان بعيد عن الزحمة ومش غالي",
+  "gold_demand": {
+   "D": "أسوان",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": "low",
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1743861",
+   "Q7833054",
+   "Q959631"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q013",
+  "text": "عايز أروح الأقصر وأشوف آثار، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q676508",
+   "Q1323768",
+   "Q286631",
+   "Q431422"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q014",
+  "text": "نفسي في آثار مشهورة في الحوامدية",
+  "gold_demand": {
+   "D": "الحوامدية",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q287375",
+   "Q997397",
+   "Q1527638"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q015",
+  "text": "أشهر معالم في الإسكندرية عندكم؟",
+  "gold_demand": {
+   "D": "الإسكندرية",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1938065",
+   "Q492487",
+   "Q20386666"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q016",
+  "text": "رايح الإسكندرية يومين، عايز أشوف القلاع والأماكن القديمة",
+  "gold_demand": {
+   "D": "الإسكندرية",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1938065",
+   "Q43244",
+   "Q492487"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q017",
+  "text": "نفسي في خرايب أثرية مشهورة في الأقصر",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q3775633",
+   "Q820028",
+   "Q1427051"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q018",
+  "text": "أهم حاجة في الجيزة، هرم أو حاجة زي كده",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q37200",
+   "Q130958",
+   "Q2583681"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q019",
+  "text": "عايز أروح القاهرة وأشوف حدائق، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q286446",
+   "Q6392353",
+   "Q12207340"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q020",
+  "text": "نفسي في آثار مشهورة في سنورس",
+  "gold_demand": {
+   "D": "سنورس",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q657455",
+   "Q11944150",
+   "Q804269"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q021",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف حاجة تتشاف في أسوان",
+  "gold_demand": {
+   "D": "أسوان",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1743861",
+   "Q3320333",
+   "Q735438",
+   "Q7833054"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q022",
+  "text": "عايز أروح سنورس وأشوف آثار، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "سنورس",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q657455",
+   "Q11944150",
+   "Q804269"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q023",
+  "text": "أشهر حديقة في القاهرة عندكم؟",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q286446",
+   "Q6392353",
+   "Q12207340"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q024",
+  "text": "عايز أروح الجيزة وأشوف متحف، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q5348411",
+   "Q2583681",
+   "Q1784177"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q025",
+  "text": "متحف صغير في القاهرة ببلاش",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": 0,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q372088",
+   "Q2420309",
+   "Q12207340"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q026",
+  "text": "نفسي في متحف مشهورة في الجيزة",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q5348411",
+   "Q2583681",
+   "Q1784177"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q027",
+  "text": "نفسي في أماكن سياحية مشهورة في أسوان",
+  "gold_demand": {
+   "D": "أسوان",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1743861",
+   "Q3320333",
+   "Q735438",
+   "Q7833054"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q028",
+  "text": "أشهر أماكن سياحية في القاهرة عندكم؟",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q312342",
+   "Q1988240",
+   "Q307747",
+   "Q2041270"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q029",
+  "text": "عايز أشوف حاجات قبطية قديمة في القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q3438824",
+   "Q2422298",
+   "Q1784177"
+  ],
+  "origin": "hand",
+  "split": "test"
+ },
+ {
+  "id": "q030",
+  "text": "نفسي في حاجة تتشاف مشهورة في ثان مدينة نصر",
+  "gold_demand": {
+   "D": "ثان مدينة نصر",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q808618",
+   "Q2919312",
+   "Q6741397"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q031",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف معالم في القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q312342",
+   "Q1988240",
+   "Q307747",
+   "Q2041270"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q032",
+  "text": "عايز أروح الأقصر وأشوف آثار، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q3775633",
+   "Q820028",
+   "Q1427051"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q033",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف معالم في ثان مدينة نصر",
+  "gold_demand": {
+   "D": "ثان مدينة نصر",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q808618",
+   "Q2919312",
+   "Q6741397"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q034",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف معالم في الحوامدية",
+  "gold_demand": {
+   "D": "الحوامدية",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q220276",
+   "Q135318"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q035",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف حاجات أثرية في الحوامدية",
+  "gold_demand": {
+   "D": "الحوامدية",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q287375",
+   "Q997397",
+   "Q1527638"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q036",
+  "text": "أشهر حاجة تتشاف في الجيزة عندكم؟",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q2474653",
+   "Q7401018",
+   "Q37200",
+   "Q3438824"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q037",
+  "text": "عايز أروح أسوان وأشوف أماكن سياحية، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "أسوان",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1743861",
+   "Q3320333",
+   "Q735438",
+   "Q7833054"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q038",
+  "text": "أشهر معالم في أسوان عندكم؟",
+  "gold_demand": {
+   "D": "أسوان",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1743861",
+   "Q3320333",
+   "Q735438",
+   "Q7833054"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q039",
+  "text": "معايا ولادي وعايز حاجة تتبسطهم في القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": "kids",
+   "G": null
+  },
+  "relevant": [
+   "Q2509245",
+   "Q286446",
+   "Q6392353"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q040",
+  "text": "عايز مكان مشهور جدا في سيناء",
+  "gold_demand": {
+   "D": "القديسة كاترين",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q377485"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q041",
+  "text": "عايز أروح الحوامدية وأشوف حاجة تتشاف، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "الحوامدية",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q220276",
+   "Q135318"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q042",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف حاجة متحفية في القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q201219",
+   "Q2586045",
+   "Q3330629",
+   "Q372088"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q043",
+  "text": "نفسي في حاجة تتشاف مشهورة في الأقصر",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q6811142",
+   "Q750212",
+   "Q13218743",
+   "Q750209"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q044",
+  "text": "عايز أروح الحوامدية وأشوف آثار، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "الحوامدية",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q287375",
+   "Q997397",
+   "Q1527638"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q045",
+  "text": "متحف في القاهرة يبقى مشهور وتقييماته حلوة، ميزانيتي ٣٠٠ جنيه",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": 300,
+   "O": "high",
+   "T": null,
+   "S": "high",
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q201219",
+   "Q3330629",
+   "Q29017001"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q046",
+  "text": "عايز حاجة أثرية في الأقصر مش زحمة",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": "low",
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q750212",
+   "Q676508",
+   "Q820028"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q047",
+  "text": "نفسي في أماكن سياحية مشهورة في الإسكندرية",
+  "gold_demand": {
+   "D": "الإسكندرية",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1938065",
+   "Q492487",
+   "Q20386666"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q048",
+  "text": "أشهر أماكن سياحية في ثان مدينة نصر عندكم؟",
+  "gold_demand": {
+   "D": "ثان مدينة نصر",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q808618",
+   "Q2919312",
+   "Q6741397"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q049",
+  "text": "نفسي في متاحف مشهورة في القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q201219",
+   "Q2586045",
+   "Q3330629",
+   "Q372088"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q050",
+  "text": "عايز أروح الأقصر وأشوف حاجة تتشاف، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q6811142",
+   "Q750212",
+   "Q13218743",
+   "Q750209"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q051",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف أماكن سياحية في الجيزة",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q2474653",
+   "Q7401018",
+   "Q37200",
+   "Q3438824"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q052",
+  "text": "نفسي في معالم مشهورة في الجيزة",
+  "gold_demand": {
+   "D": "الجيزة",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q2474653",
+   "Q7401018",
+   "Q37200",
+   "Q3438824"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q053",
+  "text": "أشهر أماكن سياحية في الأقصر عندكم؟",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q6811142",
+   "Q750212",
+   "Q13218743",
+   "Q750209"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q054",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف حاجات أثرية في الأقصر",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q676508",
+   "Q1323768",
+   "Q286631",
+   "Q431422"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q055",
+  "text": "أشهر متحف في القاهرة عندكم؟",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q201219",
+   "Q2586045",
+   "Q3330629",
+   "Q372088"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q056",
+  "text": "عايز أروح الإسكندرية وأشوف أماكن سياحية، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "الإسكندرية",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1938065",
+   "Q492487",
+   "Q20386666"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q057",
+  "text": "نفسي في آثار مشهورة في الأقصر",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q676508",
+   "Q1323768",
+   "Q286631",
+   "Q431422"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q058",
+  "text": "أشهر موقع أثري في الحوامدية عندكم؟",
+  "gold_demand": {
+   "D": "الحوامدية",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q287375",
+   "Q997397",
+   "Q1527638"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q059",
+  "text": "نفسي في حديقة مشهورة في القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q286446",
+   "Q6392353",
+   "Q12207340"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q060",
+  "text": "أشهر حدائق القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q286446",
+   "Q2509245",
+   "Q6392353"
+  ],
+  "origin": "hand",
+  "split": "dev"
+ },
+ {
+  "id": "q061",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف حاجة تتشاف في الإسكندرية",
+  "gold_demand": {
+   "D": "الإسكندرية",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q1938065",
+   "Q492487",
+   "Q20386666"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q062",
+  "text": "عايز أروح ثان مدينة نصر وأشوف حاجة تتشاف، إيه أحسن حاجة؟",
+  "gold_demand": {
+   "D": "ثان مدينة نصر",
+   "L": null,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q808618",
+   "Q2919312",
+   "Q6741397"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q063",
+  "text": "أشهر خرايب أثرية في الأقصر عندكم؟",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q3775633",
+   "Q820028",
+   "Q1427051"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q064",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف معالم في الأقصر",
+  "gold_demand": {
+   "D": "الأقصر",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q6811142",
+   "Q750212",
+   "Q13218743",
+   "Q750209"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q065",
+  "text": "ميزانيتي 200 جنيه وعايز أشوف حاجات أثرية في سنورس",
+  "gold_demand": {
+   "D": "سنورس",
+   "L": null,
+   "P": 200,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q657455",
+   "Q11944150",
+   "Q804269"
+  ],
+  "origin": "template",
+  "split": "test"
+ },
+ {
+  "id": "q066",
+  "text": "نفسي في حاجة تتشاف مشهورة في القاهرة",
+  "gold_demand": {
+   "D": "القاهرة",
+   "L": null,
+   "P": null,
+   "O": "high",
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q312342",
+   "Q1988240",
+   "Q307747",
+   "Q2041270"
+  ],
+  "origin": "template",
+  "split": "dev"
+ },
+ {
+  "id": "q067",
+  "text": "أشهر أماكن سياحية في الحوامدية عندكم؟",
+  "gold_demand": {
+   "D": "الحوامدية",
+   "L": 1,
+   "P": null,
+   "O": null,
+   "T": null,
+   "S": null,
+   "A": null,
+   "G": null
+  },
+  "relevant": [
+   "Q220276",
+   "Q135318"
+  ],
+  "origin": "template",
+  "split": "dev"
+ }
+]
